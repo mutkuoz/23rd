@@ -29,7 +29,7 @@
 	<link rel="preload" href="/assets/fonts/playfair-display-normal-latin.woff2" as="font" type="font/woff2" crossorigin />
 	<link rel="stylesheet" href="/assets/fonts.css" />
 
-	<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://23rd.utku.space/#org","name":"23rd","alternateName":"23rd the company","url":"https://23rd.utku.space","description":"A company of open innovation, named for the twenty-two milestones of human progress that came before it. Currently dormant.","email":"mailto:mutkuoz@proton.me","founder":{"@type":"Person","name":"Mehmet Utku Öztürk","url":"https://utku.space"},"address":{"@type":"PostalAddress","addressLocality":"Ankara","addressCountry":"TR"}}</script>
+	<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://23rd.utku.space/#org","name":"23rd","alternateName":"23rd the company","url":"https://23rd.utku.space","description":"A company of open innovation, named for the twenty-two milestones of human progress that came before it. Currently dormant.","email":"mailto:23rd@utku.space","founder":{"@type":"Person","name":"Mehmet Utku Öztürk","url":"https://utku.space"},"address":{"@type":"PostalAddress","addressLocality":"Ankara","addressCountry":"TR"}}</script>
 
 	<script>
 	/* apply saved theme before first paint — same storage key as utku.space */
@@ -170,20 +170,9 @@ body {
 
 /* ── the dormancy notice ───────────────────────────────────────────── */
 .dormant {
-	margin-top: 2.8rem;
-	border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair);
-	padding: 3rem 1rem; text-align: center;
+	border-bottom: 1px solid var(--hair);
+	padding: 3.6rem 1rem 3.8rem; text-align: center;
 }
-.dormant-mark {
-	display: inline-flex; align-items: center; gap: 0.55rem;
-	font-size: 0.7rem; letter-spacing: 0.22em; color: var(--muted2);
-	margin-bottom: 1.6rem;
-}
-.dormant-mark .pip {
-	width: 6px; height: 6px; border-radius: 50%; background: var(--fg);
-	animation: breathe 4.5s ease-in-out infinite;
-}
-@keyframes breathe { 0%, 100% { opacity: 0.15; } 50% { opacity: 0.85; } }
 .dormant-line {
 	font-family: var(--display); font-style: italic; font-weight: 500;
 	font-size: clamp(1.9rem, 6.4vw, 3.4rem); line-height: 1.14;
@@ -194,10 +183,6 @@ body {
 	font-size: 0.74rem; letter-spacing: 0.2em; color: var(--muted);
 }
 .dormant-wake .when { color: var(--fg); border-bottom: 1px solid var(--hair); padding-bottom: 2px; }
-.dormant-note {
-	margin: 1.9rem auto 0; max-width: 34rem;
-	font-size: 0.95rem; line-height: 1.8; color: var(--fg2); font-style: italic;
-}
 
 /* ── section rule-head ─────────────────────────────────────────────── */
 .rule-head { margin-bottom: 0.2rem; padding-bottom: 0.45rem; border-bottom: 1px solid var(--hair); }
@@ -270,7 +255,6 @@ body {
 @media (prefers-reduced-motion: reduce) {
 	html { scroll-behavior: auto; }
 	.reveal { opacity: 1; transform: none; transition: none; }
-	.dormant-mark .pip { animation: none; opacity: 0.5; }
 }
 </style>
 </head>
@@ -316,10 +300,8 @@ body {
 
 	<!-- ── THE NOTICE ─────────────────────────────────────────────────── -->
 	<section class="dormant reveal" aria-label="status">
-		<span class="dormant-mark"><span class="pip" aria-hidden="true"></span>status</span>
 		<p class="dormant-line">sleeping for now.</p>
 		<p class="dormant-wake">expected wake&#8209;up &middot; <span class="when">2031 q4</span></p>
-		<p class="dormant-note">nothing is being built here at the moment. the lineage below is the whole point of the name, and it will still be here when the lights come back on.</p>
 	</section>
 
 	<!-- ── THE LINEAGE ────────────────────────────────────────────────── -->
@@ -377,7 +359,7 @@ body {
 		<div class="rule-head"><h2 class="rule-head-label">contact</h2></div>
 		<p class="lede">the inbox stays open while the lights are off. partnerships, questions, and totally unrelated inquiries are all welcome &mdash; replies may be slower than they used to be.</p>
 		<ul class="contact-list">
-			<li><span class="k">email</span><span><a href="mailto:mutkuoz@proton.me">mutkuoz@proton.me</a></span></li>
+			<li><span class="k">email</span><span><a href="mailto:23rd@utku.space">23rd@utku.space</a></span></li>
 			<li><span class="k">founder</span><span><a href="https://utku.space">mehmet utku öztürk</a></span></li>
 			<li><span class="k">code</span><span><a href="https://github.com/mutkuoz" target="_blank" rel="noopener">github.com/mutkuoz</a></span></li>
 		</ul>
